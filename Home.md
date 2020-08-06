@@ -73,7 +73,6 @@ Provides transactions details a given `transaction_id`
 #### Models: 
 
 ```rust
-
 pub struct TransactionDetails {
     pub executed_at: Option<i64>,
     pub tx_status: TransactionStatus,
@@ -107,5 +106,20 @@ pub struct MultisigExecutionDetails {
 pub struct MultisigConfirmation {
     pub signer: String,
     pub signature: Option<String>,
+}
+```
+
+###About
+
+Provides information regarding this service.
+- `/about`
+
+#### Model
+```rust
+pub struct About {
+    pub transaction_service_base_url: String, // base URL string used for backend requests
+    pub name: String, // crate name
+    pub version: String, // env variable VERSION, defaults to crate version
+    pub build_number: Option<String>, // TBD, probably commit count of master
 }
 ```
