@@ -109,7 +109,7 @@ pub struct MultisigConfirmation {
 }
 ```
 
-###About
+### About
 
 Provides information regarding this service.
 - `/about`
