@@ -17,11 +17,11 @@ This should not be handled by the clients, as the paginated data contains both l
 <details>
     <summary>Page</summary>
     
-    ```rust
-        pub struct Page<T> {
-            pub next: Option<String>,
-            pub previous: Option<String>,
-            pub results: Vec<T>,
-        }
-    ```
+```rust
+pub struct Page<T> {
+    pub next: Option<String>,
+    pub previous: Option<String>,
+    pub results: Vec<T>,
+}
+```
 </details>
