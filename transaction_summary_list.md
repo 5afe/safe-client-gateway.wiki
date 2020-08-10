@@ -53,7 +53,7 @@ pub struct ExecutionInfo {
 </details>
 
 <details>
-<summary>TransactionInfo (Transfer, SettingsChange, Custom)</summary>
+<summary>TransactionInfo (Transfer, SettingsChange, Custom, Creation)</summary>
 
 ```rust
 pub enum TransactionInfo {
@@ -80,13 +80,7 @@ pub struct Custom {
     pub data_size: String,
     pub value: String,
 }
-```
-</details>
 
-<details>
-<summary>TransactionInfo::Creation</sumamry>
-
-```rust
 pub struct Creation {
     pub creator: String,
     pub transaction_hash: String,
