@@ -6,7 +6,7 @@ Additionally, this endpoints adds at the end of the last page of data a 4th type
 
 ## Path
 
-`/safes/<safe_address>/transactions`
+`/v1/safes/<safe_address>/transactions`
 
 ## Query parameters
 
@@ -188,6 +188,8 @@ pub struct EtherTransfer {
       }
     },
 //...
+  ]
+}
 ```
 </details>
 
@@ -196,7 +198,7 @@ pub struct EtherTransfer {
 
 ```json
 //...
- {
+    {
       "id": "ethereum_0x1230B3d59858296A31053C1b8562Ecf89A2f888b_6953673_0x1d90bdba3cd41f91",
       "timestamp": 1596460694000,
       "txStatus": "SUCCESS",
@@ -248,20 +250,23 @@ pub struct EtherTransfer {
 <summary>Sample 1</summary>
 
 ```json
+{ 
 //...
-    {
-      "id": "creation_0x1230B3d59858296A31053C1b8562Ecf89A2f888b",
-      "timestamp": 1591631390000,
-      "txStatus": "SUCCESS",
-      "txInfo": {
-        "type": "Creation",
-        "creator": "0xF2CeA96575d6b10f51d9aF3b10e3e4E5738aa6bd",
-        "transactionHash": "0xea4e3d32d5fe40d486a9d8bd9e426a9ec22c979829f4016c70382d7148ffebf0",
-        "masterCopy": "0x34CfAC646f301356fAa8B21e94227e3583Fe3F5F",
-        "factory": "0x76E2cFc1F5Fa8F6a5b3fC4c8F4788F0116861F9B"
-      },
-      "executionInfo": null
-    }
+    "results": [
+//...
+        {
+        "id": "creation_0x1230B3d59858296A31053C1b8562Ecf89A2f888b",
+        "timestamp": 1591631390000,
+        "txStatus": "SUCCESS",
+        "txInfo": {
+            "type": "Creation",
+            "creator": "0xF2CeA96575d6b10f51d9aF3b10e3e4E5738aa6bd",
+            "transactionHash": "0xea4e3d32d5fe40d486a9d8bd9e426a9ec22c979829f4016c70382d7148ffebf0",
+            "masterCopy": "0x34CfAC646f301356fAa8B21e94227e3583Fe3F5F",
+            "factory": "0x76E2cFc1F5Fa8F6a5b3fC4c8F4788F0116861F9B"
+        },
+        "executionInfo": null
+        }
   ]
 }
 ```
