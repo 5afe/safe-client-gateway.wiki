@@ -41,6 +41,20 @@ pub struct TransactionSummary {
 </details>
 
 <details>
+<summary>TransactionStatus</summary>
+
+```rust
+pub enum TransactionStatus {
+    AwaitingConfirmations,
+    AwaitingExecution,
+    Cancelled,
+    Failed,
+    Success,
+}
+```
+</details>
+
+<details>
 <summary>ExecutionInfo</summary>
 
 ```rust
@@ -126,5 +140,106 @@ pub struct EtherTransfer {
 ## JSON
 
 ### Example: Paginated Transaction Summaries
+<details>
+<summary>Sample 1: pagination and Multisig Transactions mapped to SettingsChange and Custom</summary>
+
+```json
+{
+  "next": "http://localhost:8000/v1/safes/0x1230B3d59858296A31053C1b8562Ecf89A2f888b/transactions?next=limit%3D20%26offset%3D20",
+  "previous": null,
+  "results": [
+    {
+      "id": "multisig_0x0ef685fb7984d7314c1368497e1b0c73016066bec41f966d32f18354b88fbd46",
+      "timestamp": 1596792600322,
+      "txStatus": "AWAITING_CONFIRMATIONS",
+      "txInfo": {
+        "type": "SettingsChange",
+        "dataDecoded": {
+          "method": "changeThreshold",
+          "parameters": [
+            {
+              "name": "_threshold",
+              "type": "uint256",
+              "value": "2"
+            }
+          ]
+        }
+      },
+      "executionInfo": {
+        "nonce": 180,
+        "confirmationsRequired": 3,
+        "confirmationsSubmitted": 1
+      }
+    },
+    {
+      "id": "multisig_0xe1da4ef7552069404077a1c2d1c007629b263ed614fbeea426572c7dfe8a5771",
+      "timestamp": 1596791774000,
+      "txStatus": "SUCCESS",
+      "txInfo": {
+        "type": "Custom",
+        "to": "0xB522a9f781924eD250A11C54105E51840B138AdD",
+        "dataSize": "548",
+        "value": "0"
+      },
+      "executionInfo": {
+        "nonce": 179,
+        "confirmationsRequired": 3,
+        "confirmationsSubmitted": 3
+      }
+    },
+// ...
+```
+</details>
+
+<details>
+<summary>Sample 2: Mapping Ethereum Transaction to Transfer</summary>
+
+```json
+//...
+ {
+      "id": "ethereum_0x1230B3d59858296A31053C1b8562Ecf89A2f888b_6953673_0x1d90bdba3cd41f91",
+      "timestamp": 1596460694000,
+      "txStatus": "SUCCESS",
+      "txInfo": {
+        "type": "Transfer",
+        "sender": "0x938bae50a210b80EA233112800Cd5Bc2e7644300",
+        "recipient": "0x1230B3d59858296A31053C1b8562Ecf89A2f888b",
+        "direction": "INCOMING",
+        "transferInfo": {
+          "type": "ERC20",
+          "tokenAddress": "0xc778417E063141139Fce010982780140Aa0cD5Ab",
+          "tokenName": "Wrapped Ether",
+          "tokenSymbol": "WETH",
+          "logoUri": "https://gnosis-safe-token-logos.s3.amazonaws.com/0xc778417E063141139Fce010982780140Aa0cD5Ab.png",
+          "decimals": 18,
+          "value": "50000000000000"
+        }
+      },
+      "executionInfo": null
+    },
+    {
+      "id": "ethereum_0x1230B3d59858296A31053C1b8562Ecf89A2f888b_6953665_0x7decf385a08ac07a",
+      "timestamp": 1596460574000,
+      "txStatus": "SUCCESS",
+      "txInfo": {
+        "type": "Transfer",
+        "sender": "0x938bae50a210b80EA233112800Cd5Bc2e7644300",
+        "recipient": "0x1230B3d59858296A31053C1b8562Ecf89A2f888b",
+        "direction": "INCOMING",
+        "transferInfo": {
+          "type": "ERC20",
+          "tokenAddress": "0xc778417E063141139Fce010982780140Aa0cD5Ab",
+          "tokenName": "Wrapped Ether",
+          "tokenSymbol": "WETH",
+          "logoUri": "https://gnosis-safe-token-logos.s3.amazonaws.com/0xc778417E063141139Fce010982780140Aa0cD5Ab.png",
+          "decimals": 18,
+          "value": "500000000000000"
+        }
+      },
+      "executionInfo": null
+    },
+//...
+```
+</details>
 
 ### Example: Creation Transaction
