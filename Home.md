@@ -15,5 +15,6 @@ Detailed documentation pages for each endpoint currently available in this servi
  * [About](https://github.com/gnosis/safe-client-gateway/wiki/about)
  * [Summary list](https://github.com/gnosis/safe-client-gateway/wiki/transaction_summary_list)
  * [Details](https://github.com/gnosis/safe-client-gateway/wiki/transaction_details)
+ * [Confirmation](https://github.com/gnosis/safe-client-gateway/wiki/transactions_confirmation)
  * [Queued transactions](https://github.com/gnosis/safe-client-gateway/wiki/transactions_queued)
  * [Transaction history](https://github.com/gnosis/safe-client-gateway/wiki/transactions_history)
