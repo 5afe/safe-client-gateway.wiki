@@ -12,7 +12,7 @@ A `TransactionListItem` can be either a `Label` (containing either `Next` or `Qu
 
 `GET /v1/safes/<safe_address>/transactions/queued?<page_url>&<timezone_offset>&<trusted>`
 
-The response is corresponds to the `TransactionListItem` polymorphic struct details in the models sections. 
+The response is a list of `TransactionListItem`, which is a polymorphic struct. Details follow in the models sections. 
 
 ## Query parameters
 
