@@ -1,12 +1,14 @@
 # Transactions History
 
-This endpoint returns all the transactions that have been executed. Just to draw a contrast with the [old transactions](https://github.com/gnosis/safe-client-gateway/wiki/transaction_summary_list) endpoint; cancelled transactions will not be shown in this endpoint. Therefore, there is no concept of conflicting `nonces` for this endpoint, as there could potentially be for queued transactions.
+This endpoint returns all the transactions that have been executed for a given safe. Just to draw a contrast with the [old transactions](https://github.com/gnosis/safe-client-gateway/wiki/transaction_summary_list) endpoint; cancelled transactions will not be shown in this endpoint. Therefore, there is no concept of conflicting `nonces` for this endpoint, as there could potentially be for queued transactions.
 
 This endpoint does not return any `TransactionListItem::Label` nor `TransactionListItem::ConflictHeader` as of the writing of this iteration of this document. 
 
-Transaction are aggregated by day and for each day there is a `TransactionListItem::DateLabel` that is added. The timestamp returned corresponds to the **date** only, **time** fields should be therefore ignored. The dates are returned in UTC, in a later iteration this will be offset by the `timezone_offset` sent by the clients in the query parameter. Additionally, `TransactionListItem::Transaction` is return with the same data layout as in the [queued](https://github.com/gnosis/safe-client-gateway/wiki/transactions_queued) and [old transactions](https://github.com/gnosis/safe-client-gateway/wiki/transaction_summary_list) endpoints.
+Transaction are aggregated by day and for each day there is a `TransactionListItem::DateLabel` added. The timestamp returned corresponds to the **date** only, **time** fields should be therefore ignored. The dates are returned in UTC, in a later iteration this will be offset by the `timezone_offset` sent by the clients in the query parameter. 
 
-The structure of the transaction object corresponds to that of a `TransactionSummary` (as presented in [models](https://github.com/gnosis/safe-client-gateway/wiki/transactions_queued#models))
+`TransactionListItem::Transaction` is returned with the same data layout as in the [queued](https://github.com/gnosis/safe-client-gateway/wiki/transactions_queued) endpoint.
+
+The structure of the `transaction` object corresponds to that of a `TransactionSummary` (as presented in [models](https://github.com/gnosis/safe-client-gateway/wiki/transactions_queued#models))
 
 ## Path
 
