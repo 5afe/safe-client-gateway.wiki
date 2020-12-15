@@ -6,3 +6,6 @@ The types served by the gate way are `Transfer`, `SettingsChange` and `Custom`. 
 
 * [Summary List](https://github.com/gnosis/safe-client-gateway/wiki/transaction_summary_list)
 * [Details](https://github.com/gnosis/safe-client-gateway/wiki/transaction_details)
+* [Confirmation](https://github.com/gnosis/safe-client-gateway/wiki/transactions_confirmation)
+* [Queued](https://github.com/gnosis/safe-client-gateway/wiki/transactions_queued)
+* [History](https://github.com/gnosis/safe-client-gateway/wiki/transactions_history)
