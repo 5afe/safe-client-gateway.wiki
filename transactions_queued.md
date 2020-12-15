@@ -19,7 +19,7 @@ The response is corresponds to the `TransactionListItem` polymorphic struct deta
 - `<safe_address>` should be the checksummed address of the safe to be observed. 
 - `<page_url>` is the desired page of data to be loaded. Values for this parameter can be either `Page.next` or `Page.previous`. **WARNING:** Don't fiddle with the values of these 2 fields.
 - `<timezone_offset>`: Currently ignored by the gateway.
-- `<trusted>`: forwarded directly to the core services. Only for debugging purposes clients *should not` send it.
+- `<trusted>`: forwarded directly to the core services. Only for debugging purposes clients **should not** send it (unless they know what they are doing).
 
 ## Models
 
