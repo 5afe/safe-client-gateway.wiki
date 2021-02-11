@@ -4,5 +4,6 @@
     * [Summary list](https://github.com/gnosis/safe-client-gateway/wiki/transaction_summary_list)
     * [Details](https://github.com/gnosis/safe-client-gateway/wiki/transaction_details)
     * [Confirmation](https://github.com/gnosis/safe-client-gateway/wiki/transactions_confirmation)
+    * [Proposals](https://github.com/gnosis/safe-client-gateway/wiki/transactions_proposal)
     * [Queued](https://github.com/gnosis/safe-client-gateway/wiki/transactions_queued)
     * [History](https://github.com/gnosis/safe-client-gateway/wiki/transactions_history)
