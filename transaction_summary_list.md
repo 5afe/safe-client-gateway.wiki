@@ -36,6 +36,7 @@ pub struct TransactionSummary {
     pub tx_status: TransactionStatus,
     pub tx_info: TransactionInfo, // Polymorphic: Transfer, SettingsChange, Custom, Creation
     pub execution_info: Option<ExecutionInfo>,
+    pub safe_app_info: Option<SafeAppInfo>
 }
 ```
 </details>
@@ -80,26 +81,36 @@ pub enum TransactionInfo {
 
 pub struct Transfer {
     pub sender: String,
+    pub sender_info: Option<AddressInfo>,
     pub recipient: String,
+    pub recipient_info: Option<AddressInfo>,
     pub direction: TransferDirection,
     pub transfer_info: TransferInfo, // Polymorphic: Erc20, Erc721, Ether
 }
 
 pub struct SettingsChange {
-    pub data_decoded: DataDecoded
+    pub data_decoded: DataDecoded,
+    pub settings_info: Option<SettingsInfo>
 }
 
 pub struct Custom {
     pub to: String,
     pub data_size: String,
     pub value: String,
+    pub method_name: Option<String>,
+    pub action_count: Option<usize>,
+    pub to_info: Option<AddressInfo>,
+    pub is_cancellation: bool,
 }
 
 pub struct Creation {
-    pub creator: String,
+ pub creator: String,
+    pub creator_info: Option<AddressInfo>,
     pub transaction_hash: String,
-    pub master_copy: Option<String>,
+    pub implementation: Option<String>,
+    pub implementation_info: Option<AddressInfo>,
     pub factory: Option<String>,
+    pub factory_info: Option<AddressInfo>,
 }
 ```
 </details>
@@ -133,6 +144,18 @@ pub struct Erc721Transfer {
 
 pub struct EtherTransfer {
     pub value: String,
+}
+```
+</details>
+
+<details>
+<summary>SafeAppInfo</summary>
+
+```rust
+pub struct SafeAppInfo {
+    pub name: String,
+    pub url: String,
+    pub logo_url: String,
 }
 ```
 </details>

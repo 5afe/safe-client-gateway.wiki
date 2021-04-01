@@ -25,6 +25,7 @@ pub struct TransactionDetails {
     pub tx_data: Option<TransactionData>,
     pub detailed_execution_info: Option<DetailedExecutionInfo>, // Polymorphic: Multisig, Module
     pub tx_hash: Option<String>,
+    pub safe_app_info: Option<SafeAppInfo>,
 }
 ```
 </details>
@@ -54,16 +55,24 @@ pub struct ModuleExecutionDetails {
 pub struct MultisigExecutionDetails {
     pub submitted_at: i64,
     pub nonce: u64,
+    pub safe_tx_gas: usize,
+    pub base_gas: usize,
+    pub gas_price: String,
+    pub gas_token: String,
+    pub refund_receiver: String,
     pub safe_tx_hash: String,
     pub executor: Option<String>,
     pub signers: Vec<String>,
     pub confirmations_required: u64,
     pub confirmations: Vec<MultisigConfirmation>,
+    pub rejectors: Option<Vec<String>>,
+    pub gas_token_info: Option<TokenInfo>,
 }
 
 pub struct MultisigConfirmation {
     pub signer: String,
     pub signature: Option<String>,
+    pub submitted_at: i64,
 }
 ```
 </details>
