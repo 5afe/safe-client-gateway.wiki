@@ -148,6 +148,49 @@ pub struct EtherTransfer {
 ```
 </details>
 
+
+<details>
+<summary>SettingsInfo</summary>
+
+```rust
+pub enum SettingsInfo {
+    SetFallbackHandler {
+        handler: String,
+        handler_info: Option<AddressInfo>,
+    },
+    AddOwner {
+        owner: String,
+        owner_info: Option<AddressInfo>,
+        threshold: u64,
+    },
+    RemoveOwner {
+        owner: String,
+        owner_info: Option<AddressInfo>,
+        threshold: u64,
+    },
+    SwapOwner {
+        old_owner: String,
+        old_owner_info: Option<AddressInfo>,
+        new_owner: String,
+        new_owner_info: Option<AddressInfo>,
+    },
+    ChangeThreshold { threshold: u64 },
+    ChangeImplementation {
+        implementation: String,
+        implementation_info: Option<AddressInfo>,
+    },
+    EnableModule {
+        module: String,
+        module_info: Option<AddressInfo>,
+    },
+    DisableModule {
+        module: String,
+        module_info: Option<AddressInfo>,
+    },
+}
+```
+</details>
+
 <details>
 <summary>SafeAppInfo</summary>
 
