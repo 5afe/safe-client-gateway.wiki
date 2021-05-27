@@ -14,8 +14,8 @@ The total balance in the designated fiat is also part of the response.
 
 ## Query parameters
 
-`<trusted>` : A token is defined as trusted by our core service process when adding them. Default value is `false`
-`<exclude_spam>`: A token is defined as spam by our core service process when adding them. Default value is `true`
+- `<trusted>` : A token is defined as trusted by our core service process when adding them. Default value is `false`
+- `<exclude_spam>`: A token is defined as spam by our core service process when adding them. Default value is `true`
 
 ## Models
 
