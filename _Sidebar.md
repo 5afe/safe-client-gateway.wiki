@@ -1,5 +1,7 @@
   * [Home](https://github.com/gnosis/safe-client-gateway/wiki/Home)
   * [About](https://github.com/gnosis/safe-client-gateway/wiki/about)
+  * [Balances](https://github.com/gnosis/safe-client-gateway/wiki/balances)
+  * [Collectibles](https://github.com/gnosis/safe-client-gateway/wiki/collectibles)
   * [Transactions](https://github.com/gnosis/safe-client-gateway/wiki/transactions)
     * [Summary list](https://github.com/gnosis/safe-client-gateway/wiki/transaction_summary_list)
     * [Details](https://github.com/gnosis/safe-client-gateway/wiki/transaction_details)

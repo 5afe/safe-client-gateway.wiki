@@ -13,6 +13,8 @@ Enums are **SCREAMING_SNAKE_CASED** on serialization and the variant is always p
 Detailed documentation pages for each endpoint currently available in this service:
 
  * [About](https://github.com/gnosis/safe-client-gateway/wiki/about)
+ * [Balances](https://github.com/gnosis/safe-client-gateway/wiki/balances)
+ * [Collectibles](https://github.com/gnosis/safe-client-gateway/wiki/collectibles)
  * [Summary list](https://github.com/gnosis/safe-client-gateway/wiki/transaction_summary_list)
  * [Details](https://github.com/gnosis/safe-client-gateway/wiki/transaction_details)
  * [Confirmation](https://github.com/gnosis/safe-client-gateway/wiki/transactions_confirmation)
